@@ -5,9 +5,12 @@ Batch downloading sequence data in only 3 simple steps!
 
 ## Taxa table
 
-You have to specify the taxonomic groups you would like to download sequences for. Its recommended to only download data fro Order and Family level, using the latin names. Other taxonomic levels might work, but might download to much data (millions of sequences) or are not unique like Genus names.
+You have to specify the taxonomic groups you would like to download sequences for. Its recommended to only download data for Order and Family level, using the latin names. Other taxonomic levels might work, but might download to much data (millions of sequences) or are not unique like Genus names. You can take a look at the [taxa_small.csv](https://github.com/VascoElbrecht/PrimerMiner/blob/master/Sample_Data/taxa_small.csv) table that comes with the package tutorial!
 
+The first column _Order_ specifies the group you want to download data for. Typically this is an Order, but you can also enter family names or subfamily if you are interested in these. All data and processed files will be downloaded in folders with the group names given in the _Order_ column.
+If you want, you can specify a subset of taxa for every given Group in the second column _Family_. For example, if you are interested in sequences fro the Order [Coleoptera (Beetles)](https://en.wikipedia.org/wiki/Beetle) but only care about aquatic beetles, you can specify only aquatic families in the second column. All sequences will be downloaded into the folder "Coleoptera" but only data for the groups specified in the second column will be downloaded and used.
 
+Note: There is currently a [bug](https://github.com/VascoElbrecht/PrimerMiner/issues/10), causing the script to crash if the second column is empty. Thus just add a taxon that does not exist to work around this bug.
 
 
 
