@@ -5,8 +5,8 @@ PrimerMiner is an R package that batch downloads and processes DNA barcoding seq
 ### The problem with common primer developed strategies:
 
 For primer development, their are usually two strategies used;
-1. **Only** mitochondrial genomes are considered for primer development, as they are supposedly highly reliable. But this limits the sequences the primers are developed to often less than a few hundred if mitochondrial genomes are available at all.
-2. **All** available gene sequences are downloaded from NCBI, BOLD or a group specific repository. While this gives more data than mitochondrial genomes, the data is often biassed towards a few common overrepresented taxa in these datasets. Further, only using one database does not use the full potential of the available repositories.
+* **Only** mitochondrial genomes are considered for primer development, as they are supposedly highly reliable. But this limits the sequences the primers are developed to often less than a few hundred if mitochondrial genomes are available at all.
+* **All** available gene sequences are downloaded from NCBI, BOLD or a group specific repository. While this gives more data than mitochondrial genomes, the data is often biassed towards a few common overrepresented taxa in these datasets. Further, only using one database does not use the full potential of the available repositories.
 
 Additionally, when generating primers for metabarcoding surveys, often 10 or more Orders have to be considered, and data manually downloaded and processed for each group.
 
