@@ -42,7 +42,7 @@ The PrimerMiner primer evaluation tools allow for full customisability and trans
 * The aligned sequences can be visualised for several groups using `plot_alignments()`
 * Using a alignment of sequences, primers can be `evaluate_primer()` based on missmatches (Not jet implemented!)
 
-## System Requirements and limitations
+### System Requirements and limitations
 * PrimerMiner uses [Vsearch](https://github.com/torognes/vsearch) for sequence clustering and thus only works with linux based systems. The package comes bundled with Vsearch and was tested on MacOSX (should also work on linux based systems, but this was not tested).
 * Does not work on Windows based operating systems!
 * Requires an (fast) internet connection and installation of R
