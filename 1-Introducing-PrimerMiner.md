@@ -1,6 +1,6 @@
 ## What can PrimerMiner do for you?
 
-PrimerMiner is an R package that **batch downloads** and processes DNA barcoding sequences from [NCBI](https://www.ncbi.nlm.nih.gov/nuccore/) and [BOLD](https://www.boldsystems.org/) for specified orders or families. It also has powerful visualisation and **primer evaluation tools** (good alternative to [ecoPCR](http://metabarcoding.org/obitools/doc/scripts/ecoPCR.html)) to test developed primers and existing prime from the literature _in silico_. 
+PrimerMiner is an R package that **batch downloads** and processes DNA barcoding sequences from [NCBI](https://www.ncbi.nlm.nih.gov/nuccore/) and [BOLD](https://www.boldsystems.org/) for specified orders or families. It also has powerful visualisation and **primer evaluation tools** (good alternative to [ecoPCR](http://metabarcoding.org/obitools/doc/scripts/ecoPCR.html)) to test developed primers and existing primers from the literature _in silico_. 
 
 ### The problem with common primer developed strategies:
 
