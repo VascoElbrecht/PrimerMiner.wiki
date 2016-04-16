@@ -19,19 +19,13 @@ All download parameters are configured using a .txt file which can be generated 
 The configuration file contains short comments, explaining each function. The default settings should be fine for typical use scenarios, and sequences are downloaded from NCBI and BOLD for the cytochrome oxidase I ([COI](https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I)) gene which is the standard for [DNA barcoding](https://en.wikipedia.org/wiki/DNA_barcoding) of animals. 
 
 The following parameters could be particularly interesting:
-* 
-
-
-
+* `T = TRUE` and `F = False`, change these parameters to turn functions off and on.
+* `Marker = c("COi", "CO1", "COXi", "COX1")` here you specify for which marker you want to download data. Make sure to consider different writing styles and keep brackets like `c("maker name 1", "marker name 2")` while separating each style with a comma. To download data for the ribosomal 16S marker use for example `Marker = c("16S", "16S ribosomal RNA", "small ribosomal subunit RNA", "s-rRNA")`. Make sure to turn of downloading of data from BOLD should you not download COI sequence data using `download_bold = F`. Also should your marker not be present on mitochondrial genomes you can turn off downloading mitogenomes as well using `download_mt = F`.
+* `Download = T` and `Merge_and_Cluster_data = T` can be used to first download data without clustering (e.g. to manually check or modify sequences). Then you can turn downloading off and cluster the changed sequences. This way you can also add your own sequences, just add them into a file in the respective raw sequence file like "Coloptera_mito.fasta". Please note that all files will be over written if you download data a second time into the same location!
+* `Skip_if_complete = T` for each group, once all data has been downloaded and clustered, the data will not be re-downloaded and processed again for the respective groups. This is useful if you download a lot of data and the script gets interrupted by a time out on the BOLD or NCBI servers (which can happen sometimes). In such a case you can just start `batch_download()` again and the script will continue downloading where it was stopped.
+# `clipping_left_GB = 26`, `clipping_right_GB = 26`, `clipping_right_bold = 26` and `clipping_left_bold = 26` when downloading partial sequences from NCBI and BOLD you **have** to apply clipping on both sides, as some people are not trimming away the primer regions in their Sanger sequences! For example, most COI sequences are generated for the Folmer region. If you are developing primers within the Folmer-region, you can set the clipping to `= 0`. However, is your goal to optimise Folmer based primers, make sure to add at least 26 base pairs clipping, to remove untrimmed primers from your dataset. For mitochondrial genomes this is not necessary, as a 100 bp buffer is added to the flanking regions of your marker of interest (`add_mt = 100`).
 
 ## Batch download data
 
 
 **Note**: Please don't run PrimerMiner in the Download folder on Mac OSX as it will crash for an unknown reason. Any other place on your computer, PrimerMiner should run fine (for example your Desktop or document Folder)
-
-## Adding your own sequences to the data set
-
-
-
-
-
