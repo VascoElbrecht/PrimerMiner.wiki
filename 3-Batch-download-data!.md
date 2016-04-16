@@ -10,8 +10,26 @@ You have to specify the taxonomic groups you would like to download sequences fo
 The first column _Order_ specifies the group you want to download data for. Typically this is an Order, but you can also enter family names or subfamily if you are interested in these. All data and processed files will be downloaded in folders with the group names given in the _Order_ column.
 If you want, you can specify a subset of taxa for every given Group in the second column _Family_. For example, if you are interested in sequences fro the Order [Coleoptera (Beetles)](https://en.wikipedia.org/wiki/Beetle) but only care about aquatic beetles, you can specify only aquatic families in the second column. All sequences will be downloaded into the folder "Coleoptera" but only data for the groups specified in the second column will be downloaded and used.
 
-Note: There is currently a [bug](https://github.com/VascoElbrecht/PrimerMiner/issues/10), causing the script to crash if the second column is empty. Thus just add a taxon that does not exist to work around this bug.
+**Note:** There is currently a [bug](https://github.com/VascoElbrecht/PrimerMiner/issues/10), causing the script to crash if the second column is empty. Thus just add a taxon that does not exist to work around this bug.
 
+## Configure download parameters
+
+All download parameters are configured using a .txt file which can be generated running `batch_config("config.txt")` in R. Please generate a new configuration file, if you are using a newer version of PrimerMiner (backward compatibility is not guaranteed). 
+
+The configuration file contains short comments, explaining each function. The default settings should be fine for typical use scenarios, and sequences are downloaded from NCBI and BOLD for the cytochrome oxidase I ([COI](https://en.wikipedia.org/wiki/Cytochrome_c_oxidase_subunit_I)) gene which is the standard for [DNA barcoding](https://en.wikipedia.org/wiki/DNA_barcoding) of animals. 
+
+The following parameters could be particularly interesting:
+* 
+
+
+
+
+## Batch download data
+
+
+**Note**: Please don't run PrimerMiner in the Download folder on Mac OSX as it will crash for an unknown reason. Any other place on your computer, PrimerMiner should run fine (for example your Desktop or document Folder)
+
+## Adding your own sequences to the data set
 
 
 
