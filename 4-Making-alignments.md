@@ -5,15 +5,14 @@ There are different possibilities / and software to generate alignments. We reco
 
 ## Mapping reads to reference with Geneious
 
+From each Group folder, import the OTU consensus files (`Group_name_all_cons_cluster_Majority.fasta`) and mitochondrial reads (Group_name_mito.fasta) into Geneious. We recommend using the [MAFFT plugin](http://www.geneious.com/plugins/mafft-plugin) to make an alignment of the mitochondrial COI sequences and extract the consensus sequence from that alignment with a 25% threshold.
 
-### Strip gaps and finding the desired region
+The reads can then be mapped against the mitochondrial reads using `Map to reference` with `High Sensitivity / Medium` and 0-3 fine tuning. You might have to try out a few settings for your dataset, to get an alignment as accurate as possible. 
+Identify your region of interest by searching for the primer binds (Fror example LCO / HCO) and extract the complete regoin (without the consensus sequence).
 
-### Exporting fasta 
+Additionally you want to remove any gaps in the extraction by manual editing or `Tools` -> `Strip Alignment Columns...` with `Strip Alignment Columns with: at least 95-99% gaps`. However be careful to not remove flanking regions from your alignment! Should flanking regions still be removed with a 99% threshold, you might have to divide your alignment into several parts and stitch them together afterwards (e.g. with mapping all of them again to the reference consensus or copy pasting them in the fasta file). 
 
-
-
-
-
+Once you have a gap free alignment of all sequences, you can save it as a fasta file with `File` -> `Export` -> `Selected Documents...` -> `FASTA (.*fasta)`. Make sure to export missing ends as gaps (-) and do not wrap sequences! Repeat this process for all groups and make sure that sequences between groups are aligned / the same region was extracted. Otherwise the visualisation will not work and sequences between groups are not comparable.
 
 
 
