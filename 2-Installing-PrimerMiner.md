@@ -1,4 +1,4 @@
-Youtube video tutorial: [Downloading and installing PrimerMiner!](https://www.youtube.com/watch?v=bpFMJbu-18Q) 2:16
+**Youtube video tutorial:** [Downloading and installing PrimerMiner!](https://www.youtube.com/watch?v=bpFMJbu-18Q)
 
 ## Download Primer Miner
 
