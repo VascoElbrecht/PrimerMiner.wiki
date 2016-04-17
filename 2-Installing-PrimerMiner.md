@@ -1,3 +1,5 @@
+Youtube video tutorial: [Downloading and installing PrimerMiner!](https://www.youtube.com/watch?v=bpFMJbu-18Q) 2:16
+
 ## Download Primer Miner
 
 Download the latest PrimerMiner version from the [releases](https://github.com/VascoElbrecht/PrimerMiner/releases)! PrimerMiner is an R package, the R software can be [download here](https://www.r-project.org/).
