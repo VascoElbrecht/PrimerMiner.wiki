@@ -15,3 +15,5 @@ To plot the alignments and save them as a pdf file run;
 You can provide custom names for each alignment with the variable `Order_names` or automatically name the files using regular expressions (see example above). 
 
 With `start` and `end` you can define the part of the alignment you want to plot (On default the whole alignment is plotted). `threshold = 0.1` defines the minimum abundance of a nucleotide to be counted in the consensus sequence of all alignments.
+
+You can look at an example plot used for primer evaluation [here](https://twitter.com/luckylionde/status/714847038496702464).
