@@ -1,5 +1,7 @@
 Welcome to the PrimerMiner wiki!
 
+You can find a YouTube video tutorial, for each chapter of this wiki. PrimerMiner is really easy to use (see quick start guide), but if you have trouble feel free contact me (luckylion07@googlemail.com or [@luckylionde](https://twitter.com/luckylionde)).
+
 
 ## Citing PrimerMiner
 
