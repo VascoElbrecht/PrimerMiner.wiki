@@ -1,3 +1,5 @@
+**YouTUbe video tutorial:** [Plotting sequence alignments with PrimerMiner](https://www.youtube.com/watch?v=iRI_NEXSY6M)
+
 Once you have extracted the region of interest, you can plot the alignments using `plot_alignments()`. Please keep in mind that all alignments from your groups have the be the same length and from the same region without gaps!
 
 **Note**: Currently there is an bug when only one alignment is plotted causing the program to crash. If you want to plot only one alignment, polt it twice, to work around this.
