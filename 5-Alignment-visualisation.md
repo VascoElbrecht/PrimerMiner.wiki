@@ -1,4 +1,4 @@
-**YouTUbe video tutorial:** [Plotting sequence alignments with PrimerMiner](https://www.youtube.com/watch?v=iRI_NEXSY6M)
+**YouTube video tutorial:** [Plotting sequence alignments with PrimerMiner](https://www.youtube.com/watch?v=iRI_NEXSY6M)
 
 Once you have extracted the region of interest, you can plot the alignments using `plot_alignments()`. Please keep in mind that all alignments from your groups have the be the same length and from the same region without gaps!
 
