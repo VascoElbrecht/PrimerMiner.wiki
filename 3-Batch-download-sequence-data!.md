@@ -1,4 +1,4 @@
-**Youtube video tutorial:** [Batch downloading sequence data with PrimerMiner](https://www.youtube.com/watch?v=ejU7LFjACAI)
+**Youtube video tutorial:** [Batch download sequence data with PrimerMiner](https://www.youtube.com/watch?v=ejU7LFjACAI)
 
 Batch downloading sequence data in only 3 simple steps!
 * The taxa of interest have to be specified in a .csv table (comma separated)
