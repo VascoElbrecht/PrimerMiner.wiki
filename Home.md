@@ -7,4 +7,4 @@ You can find a [YouTube video tutorial](https://www.youtube.com/watch?v=bpFMJbu-
 
 A preprint of PrimerMiner is now available:
 
-[Elbrecht & Leese (2016). Development and validation of DNA metabarcoding COI primers for aquatic invertebrates using the R package "PrimerMiner" - PeerJ PrePrints](https://peerj.com/preprints/2044/)
+[Elbrecht & Leese (2016). Development and validation of DNA metabarcoding COI primers for aquatic invertebrates using the R package "PrimerMiner" - PeerJ PrePrints](https://peerj.com/preprints/2044/?td=wk)
