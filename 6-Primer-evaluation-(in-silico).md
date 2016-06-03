@@ -1,3 +1,7 @@
-in silico - working on it
+Primers can be evaluated on any sequence alignment using the function 'evaluate_primer()'. Unlike other _in silico_ primer evaluation software (e.g. ecoPCR), PrimerMiner considers:
+* Position of mismatches (give higher penalties for 3' mismatches, a scoring table hast to be provided in 'mm_position', see folder 'primer_scoring' for examples).
+* Type of mismatch (optional, provide scoring table 'mm_type')
+* If two mismatches are directly besides each other, their penalties scores are doubled (considering that 2 adjacent mismatches will lead to higher instability, 'adjacent = 2').
+* N and gaps in the sequence will lead to insertions of NA (missing data), considering the 
 
-A first beta version of these tools will be available within the next weeks!
+For mismatches / gaps of each sequence to the tested primer a penalty score is given, based on the specified parameters above. The 
