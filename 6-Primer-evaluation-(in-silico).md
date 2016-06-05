@@ -18,11 +18,11 @@ An example command could look like this:
 `evaluate_primer("07_Plecoptera.fasta", "GCYCCHGAYATRGCHTTYCC", 243, 262, save="save_evaluation_table.csv", mm_position ="Position_v1.csv", adjacent=2, mm_type="Type_v1.csv")
 `
 
-Evaluation of the different parameters / penalties is processed in the following order:
-1) Scoring of mismatches
-2) Adjustment of mismatch types
-3) Increasing of penalties for adjacent mismatches
-4) Reduction of penalty if wobble bases are present in the target sequence, which partially match the primer.
+**Evaluation of the different parameters / penalties is processed in the following order:**
+1. Scoring of mismatches
+2. Adjustment of mismatch types
+3. Increasing of penalties for adjacent mismatches
+4. Reduction of penalty if wobble bases are present in the target sequence, which partially match the primer.
 
 
  
