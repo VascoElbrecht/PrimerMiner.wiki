@@ -19,9 +19,13 @@ An example command could look like this:
 `
 
 **Evaluation of the different parameters / penalties is processed in the following order:**
+
 1. Scoring of mismatches
+
 2. Adjustment of mismatch types
+
 3. Increasing of penalties for adjacent mismatches
+
 4. Reduction of penalty if wobble bases are present in the target sequence, which partially match the primer.
 
 
