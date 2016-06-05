@@ -11,9 +11,18 @@ Notice that primer evaluation is always done for a single primer, not a primer p
 
 Primer evaluation works on the basis of single primers, not primer pairs. This makes sense, as evaluating primer pairs can hide problems present in just one and makes it difficult to figure out why a primer set is not working well. However, primer pairs can be easily evaluated with PrimerMiner by combining the penalty scores from both primers!
 
-PrimerMiner can evaluate any sequence alignment (wobble bases are supported) and requires information about the primer sequence, binding position and penalty scoring matrix (see folder [primer_scoring](https://github.com/VascoElbrecht/PrimerMiner/tree/master/primer_scoring), `Position_v1.csv`). Additionally penalty scores for different mismatch types can be adjusted in the `Type_v1.csv` file (see Stadhouders et al. 2010), and penalties can be increased for `adjacent = 2` mismatches. **Note that penalties for mismatch position and mismatch scores are fully adjustable** (feel free to use your own tables, but make sure to include them together with the used settings in the supplements of your publication)!
+**PrimerMiner can evaluate any sequence alignment** (wobble bases are supported) and requires information about the primer sequence, binding position and penalty scoring matrix (see folder [primer_scoring](https://github.com/VascoElbrecht/PrimerMiner/tree/master/primer_scoring), `Position_v1.csv`). Additionally penalty scores for different mismatch types can be adjusted in the `Type_v1.csv` file (see Stadhouders et al. 2010), and penalties can be increased for `adjacent = 2` mismatches. **Note that penalties for mismatch position and mismatch scores are fully adjustable** (feel free to use your own tables, but make sure to include them together with the used settings in the supplements of your publication)!
 
 An example command could look like this:
+
 `evaluate_primer("07_Plecoptera.fasta", "GCYCCHGAYATRGCHTTYCC", 243, 262, save="save_evaluation_table.csv", mm_position ="Position_v1.csv", adjacent=2, mm_type="Type_v1.csv")
 `
 
+Evaluation of the different parameters / penalties is processed in the following order:
+1) Scoring of mismatches
+2) Adjustment of mismatch types
+3) Increasing of penalties for adjacent mismatches
+4) Reduction of penalty if wobble bases are present in the target sequence, which partially match the primer.
+
+
+ 
