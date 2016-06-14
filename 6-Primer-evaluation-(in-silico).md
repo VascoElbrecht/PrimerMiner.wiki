@@ -30,7 +30,7 @@ An example command could look like this:
 
 ## Evaluate primer pairs
 
-After evaluating single primers with `evaluate_primer()` primer paris can tested using both output tables and `combine_2_primers(table1, table2, threshold=100)`. Penalties from forward and reverse primers are combined and sequences above a given threshold are considered "failed". If `NA` values are present for one sequence, it is considered as missing data.
+After evaluating single primers with `evaluate_primer()` primer paris can tested using both output tables and `primer_threshold(table1, table2, threshold=100)`. Penalties from forward and reverse primers are combined and sequences above a given threshold are considered "failed". If `NA` values are present for one sequence, it is considered as missing data. For more information see ?primer_threshold
 
 
 
