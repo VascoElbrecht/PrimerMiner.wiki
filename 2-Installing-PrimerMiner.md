@@ -6,9 +6,7 @@ Download the latest PrimerMiner version from the [releases](https://github.com/V
 
 ## Installing required packages and PrimerMiner
 
-From within R, you can first install the packages PrimerMiner is depended on: `install.packages(c("bold", "XML", "rentrez", "seqinr", "devtools"), dependencies=T)`
-
-To install PrimerMiner, run `install.packages("path_to_file", repos = NULL, type="source")`
+From within R install PrimerMiner by running `install.packages("path_to_file", repos = NULL, type="source")` (this does include dependencies).
 
 Load the package with `library("PrimerMiner")`.
 
