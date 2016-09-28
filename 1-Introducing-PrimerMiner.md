@@ -19,7 +19,7 @@ Additionally, when generating primers for metabarcoding surveys, often 10 or mor
 - PrimerMiner is taxonomy independent on Genus and species level! As sequences are clustered on similarity, it does not matter if they had wrong taxonomy assigned, as long as their Family or Order was identified correctly.
 * PrimerMiner takes full advantage of available partial gene sequences and mitochondrial genomes from NCBI, BOLD and your own datasets.
 
-### Why PrimerMiner is superior to ecoPCR for primer evaluation? *NOT JET IMPLEMENTED*
+### Why PrimerMiner is superior to ecoPCR for primer evaluation?
 
 The sequence alignments created based on the OTUs generated with PrimerMiner are ideal to evaluate primers from the literature. There is software available to do this like [ecoPCR](http://metabarcoding.org/obitools/doc/scripts/ecoPCR.html), but it makes fundamental mistakes as the position of the and type of mismatches are not considered. Additionally ecoPCR requires complicated input files including taxonomy, while PrimerMiner requires only a sequence alignment in fasta format.
 
